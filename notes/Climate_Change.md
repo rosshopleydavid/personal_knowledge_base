@@ -10,4 +10,5 @@
 
 ## Related notes on other pages
 
+- [[Energy_Systems]]: Mark Z. Jacobson, Stanford researcher on 100% renewable energy roadmaps and black carbon's role in warming.
 - [[Energy_Systems]]: EnergyPLAN, a tool for modelling renewable energy and decarbonisation strategies.
