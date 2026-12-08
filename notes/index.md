@@ -1,0 +1,27 @@
+# Index
+
+**Summary**: Table of contents of all notes pages, with a one-line description of each.
+**Last updated**: 2026-12-08
+
+---
+
+## Latest Finds
+
+- [About EnergyPLAN](https://energyplan.eu/about-energyplan/): Free tool for hour-by-hour simulation of national and regional renewable energy systems. ([[Energy_Systems]])
+- [Groundsource: A Dataset of Flood Events from News](https://zenodo.org/records/18647054): Global dataset of 2.6 million flood events taken from news articles. ([[Climate_Change]])
+- [agribound](https://github.com/montimaj/agribound): Python toolkit for mapping field boundaries from satellite imagery and embeddings. ([[Agriculture]])
+
+## Topics
+
+### Thematic Topics
+
+- [[Agriculture]]: Farming, crops and agricultural land, including mapping field boundaries from imagery.
+- [[Climate_Change]]: Climate change, its impacts such as floods, and related datasets.
+- [[Energy_Systems]]: Energy system planning and modelling, renewable energy and low-carbon strategy tools.
+- [[Remote_Sensing]]: Satellite and aerial imagery, Earth observation data products and tools.
+
+### Technology Topics
+
+- [[Data]]: Datasets, data formats, and how data is stored and shared.
+- [[Embeddings]]: Embeddings, including Earth and satellite imagery embeddings.
+- [[Python]]: Python packages, libraries and tools.
