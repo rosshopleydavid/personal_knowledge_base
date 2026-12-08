@@ -7,9 +7,9 @@
 
 ## Latest Finds
 
+- [Cloud-Native Geospatial (Geomermaids)](https://www.geomermaids.com/cloud-native-geospatial/): Overview of cloud-native geospatial formats, STAC catalogs and query engines like DuckDB. ([[Data]])
 - [Stanford University Professor - Mark Z. Jacobson](https://web.stanford.edu/group/efmh/jacobson/): Stanford researcher behind 100% wind-water-solar energy roadmaps for countries, states and cities. ([[Energy_Systems]])
 - [Groundsource: A Dataset of Flood Events from News](https://zenodo.org/records/18647054): Global dataset of 2.6 million flood events taken from news articles. ([[Climate_Change]])
-- [agribound](https://github.com/montimaj/agribound): Python toolkit for mapping field boundaries from satellite imagery and embeddings. ([[Agriculture]])
 
 ## Topics
 

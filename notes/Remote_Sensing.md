@@ -10,4 +10,6 @@
 
 ## Related notes on other pages
 
+- [[Data]]: Cloud-Native Geospatial (Geomermaids), an overview of COG, GeoParquet, STAC and DuckDB for geospatial data.
+
 - [[Agriculture]]: agribound, a field boundary toolkit that runs on satellite imagery and embeddings.
